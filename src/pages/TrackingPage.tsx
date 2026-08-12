@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { MapPin, Truck, Navigation as NavigationIcon, CheckCircle } from 'lucide-react';
-import { ordersService, FACTORY_LOCATION } from '../services/api';
+import { ordersService } from '../services/api';
 import type { Order } from '../types/index.js';
 
 export default function TrackingPage() {
